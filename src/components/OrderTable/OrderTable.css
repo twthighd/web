@@ -1,0 +1,17 @@
+.order-table-wrapper {
+  background: #fff;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+@media (max-width: 992px) {
+  .hide-on-md {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .hide-on-sm {
+    display: none !important;
+  }
+}
